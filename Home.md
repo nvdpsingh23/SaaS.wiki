@@ -24,8 +24,9 @@ You can access and test the application by following this link.
 Upload Form:
 
 Below is a screenshot of the form where users can upload an image for analysis:
+<img width="1440" alt="Screenshot 2024-10-24 at 10 30 29 AM" src="https://github.com/user-attachments/assets/e8d30bad-5ebf-4318-ae55-94e9185363b6">
 
-<img width="746" alt="Screenshot 2024-10-24 at 2 48 29 AM" src="https://github.com/user-attachments/assets/97935eb0-5fde-46f2-8280-9ff11be500be">
+
 
 Pictures Used:
 ![flower](https://github.com/user-attachments/assets/3ee0dcd4-0b7c-4fed-b3c6-35e46f24279e)
@@ -36,10 +37,11 @@ Pictures Used:
 Results:
 
 After uploading the image, the results are displayed as a list:
+<img width="1440" alt="Screenshot 2024-10-24 at 10 31 35 AM" src="https://github.com/user-attachments/assets/31190578-033f-43da-a2ad-de3dd617e12a">
+<img width="1440" alt="Screenshot 2024-10-24 at 10 32 24 AM" src="https://github.com/user-attachments/assets/b15a3d10-d091-4d2c-9005-99a3878656e1">
+<img width="1440" alt="Screenshot 2024-10-24 at 10 32 08 AM" src="https://github.com/user-attachments/assets/21a8bd04-b2ea-4437-954f-44462f46bc80">
 
-<img width="826" alt="Screenshot 2024-10-24 at 2 46 38 AM" src="https://github.com/user-attachments/assets/659bd9bd-587d-4398-b2c0-abf57401e8cd">
-<img width="868" alt="Screenshot 2024-10-24 at 3 00 01 AM" src="https://github.com/user-attachments/assets/88799d8c-af0b-4dbf-9055-3308f582c08f">
-<img width="855" alt="Screenshot 2024-10-24 at 2 52 00 AM" src="https://github.com/user-attachments/assets/64fcc723-ccec-4624-93d0-a5de3c3b4337">
+
 
 
 3. Explanation
@@ -49,7 +51,8 @@ This section explains the code, the workflow, and how we deployed the applicatio
 1. Frontend (HTML Form)
 
 The frontend consists of a simple HTML form that allows users to upload an image. It uses enctype="multipart/form-data" to send image data to the server.
-<img width="1108" alt="Screenshot 2024-10-24 at 3 09 54 AM" src="https://github.com/user-attachments/assets/53d39aa8-6dfe-40ce-b137-7e5ec0e1653b">
+
+<img width="1440" alt="Screenshot 2024-10-24 at 10 30 29 AM" src="https://github.com/user-attachments/assets/5dd7fd90-3822-4f8f-b638-bf9e2522d13e">
 
 
 
