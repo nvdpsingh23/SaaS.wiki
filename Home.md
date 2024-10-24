@@ -65,28 +65,23 @@ The frontend consists of a simple HTML form that allows users to upload an image
 <img width="720" alt="Screenshot 2024-10-24 at 10 30 29 AM" src="https://github.com/user-attachments/assets/5dd7fd90-3822-4f8f-b638-bf9e2522d13e">
 
 
-
-2. Backend (NodeJS + Express)
-
+	2.	Backend (NodeJS + Express)
 The backend handles the server-side logic:
-
 	•	Receives the image uploaded by the user.
-	•	Uses a third-party API to analyze the image and retrieve results.
+	•	Uses the Google Cloud Vision API to analyze the image. This API offers powerful image analysis capabilities, such as label detection, face detection, and optical character recognition (OCR). By utilizing this service, the application can quickly provide users with valuable insights about their uploaded images.
 	•	Returns the list of results as an HTML response.
 
-3. API Setup
 
+	3.	API Setup
 To set up the API:
-
-	•	Enabled the required API in the developer console.
+	•	Enabled the required APIs (including Google Cloud Vision) in the developer console.
 	•	Created a service account and downloaded the credentials JSON file.
 	•	Used these credentials for authentication when making API requests from the server.
 
-4. Deployment
 
+	4.	Deployment
 The app was deployed using the following steps:
-
-	1.	Created a app.yaml file for deployment.
+	1.	Created an app.yaml file for deployment.
 	2.	Used Google Cloud SDK commands to deploy the application.
 
 gcloud auth login
