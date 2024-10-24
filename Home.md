@@ -10,6 +10,8 @@ Wiki Pages
 	2.	Demonstration
 	3.	Explanation
 	4.	State of System
+        5. Google Cloud Run Console
+
 
 1. App
 
@@ -88,4 +90,9 @@ gcloud app deploy
 Current Status:
 
 	•	The application is fully functional. Users can upload images, and the system interacts with the API to return results.
+
+5. Google Cloud Run Console
+<img width="1470" alt="Screenshot 2024-10-24 at 10 38 16 AM" src="https://github.com/user-attachments/assets/cac07e31-92f3-4a85-8cd1-107ee694f289">
+![WhatsApp Image 2024-10-24 at 10 36 43](https://github.com/user-attachments/assets/dcbb70aa-67cd-4302-bdfe-58b7c96c55c6)
+
 
