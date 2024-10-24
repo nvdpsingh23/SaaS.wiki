@@ -31,9 +31,16 @@ Below is a screenshot of the form where users can upload an image for analysis:
 
 
 Pictures Used:
+
 ![flower](https://github.com/user-attachments/assets/3ee0dcd4-0b7c-4fed-b3c6-35e46f24279e)
+Flower.jpeg
+
 ![traffic](https://github.com/user-attachments/assets/c5d96f02-6445-4121-ad9d-ab32345d2a08)
+Traffic.jpeg
+
 ![view](https://github.com/user-attachments/assets/880e32eb-3f4d-4370-b8c7-da76b5838c7f)
+View.jpeg
+
 
 
 Results:
