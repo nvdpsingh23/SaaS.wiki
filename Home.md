@@ -61,6 +61,8 @@ This section explains the code, the workflow, and how we deployed the applicatio
 1. Frontend (HTML Form)
 
 The frontend consists of a simple HTML form that allows users to upload an image. It uses enctype="multipart/form-data" to properly send image data to the server. This setup ensures that the file is correctly encoded and transmitted as part of the HTTP request.
+
+
 <img width="720" alt="Screenshot 2024-10-24 at 10 30 29 AM" src="https://github.com/user-attachments/assets/5dd7fd90-3822-4f8f-b638-bf9e2522d13e">
 
 2. Backend (NodeJS + Express)
