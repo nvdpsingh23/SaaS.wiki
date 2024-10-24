@@ -1,5 +1,3 @@
-Sure! Here’s the content formatted for GitHub Wiki, ready for you to copy and paste directly:
-
 Group 10
 
 	•	Jathin Kalyanam - ql7229
@@ -17,7 +15,7 @@ Wiki Pages
 
 This section provides a direct link to the deployed application:
 
-Link to Deployed Application: [Insert Link Here]
+Link to Deployed Application: https://qwiklabs-gcp-00-edd6a845c28.uw.r.appspot.com
 
 You can access and test the application by following this link.
 
@@ -27,13 +25,22 @@ Upload Form:
 
 Below is a screenshot of the form where users can upload an image for analysis:
 
-Insert Screenshot of the Upload Form
+<img width="746" alt="Screenshot 2024-10-24 at 2 48 29 AM" src="https://github.com/user-attachments/assets/97935eb0-5fde-46f2-8280-9ff11be500be">
+
+Pictures Used:
+![flower](https://github.com/user-attachments/assets/3ee0dcd4-0b7c-4fed-b3c6-35e46f24279e)
+![traffic](https://github.com/user-attachments/assets/c5d96f02-6445-4121-ad9d-ab32345d2a08)
+![view](https://github.com/user-attachments/assets/880e32eb-3f4d-4370-b8c7-da76b5838c7f)
+
 
 Results:
 
 After uploading the image, the results are displayed as a list:
 
-Insert Screenshot of Results
+<img width="826" alt="Screenshot 2024-10-24 at 2 46 38 AM" src="https://github.com/user-attachments/assets/659bd9bd-587d-4398-b2c0-abf57401e8cd">
+<img width="868" alt="Screenshot 2024-10-24 at 3 00 01 AM" src="https://github.com/user-attachments/assets/88799d8c-af0b-4dbf-9055-3308f582c08f">
+<img width="855" alt="Screenshot 2024-10-24 at 2 52 00 AM" src="https://github.com/user-attachments/assets/64fcc723-ccec-4624-93d0-a5de3c3b4337">
+
 
 3. Explanation
 
@@ -86,5 +93,3 @@ Current Status:
 Known Issues:
 
 	•	None currently. If you encounter issues, feel free to open a GitHub issue in the repository.
-
-Feel free to update placeholders like [Insert Link Here] and add screenshots as needed. Let me know if you need any adjustments!
