@@ -93,6 +93,5 @@ Current Status:
 
 5. Google Cloud Run Console
 <img width="1470" alt="Screenshot 2024-10-24 at 10 38 16 AM" src="https://github.com/user-attachments/assets/cac07e31-92f3-4a85-8cd1-107ee694f289">
-![WhatsApp Image 2024-10-24 at 10 36 43](https://github.com/user-attachments/assets/dcbb70aa-67cd-4302-bdfe-58b7c96c55c6)
 
-
+![WhatsApp Image 2024-10-24 at 10 36 43](https://github.com/user-attachments/assets/c710bbcb-7f34-4478-a10f-f4062edd21f0)
