@@ -60,33 +60,40 @@ This section explains the code, the workflow, and how we deployed the applicatio
 
 1. Frontend (HTML Form)
 
-The frontend consists of a simple HTML form that allows users to upload an image. It uses enctype="multipart/form-data" to send image data to the server.
-
+The frontend consists of a simple HTML form that allows users to upload an image. It uses enctype="multipart/form-data" to properly send image data to the server. This setup ensures that the file is correctly encoded and transmitted as part of the HTTP request.
 <img width="720" alt="Screenshot 2024-10-24 at 10 30 29 AM" src="https://github.com/user-attachments/assets/5dd7fd90-3822-4f8f-b638-bf9e2522d13e">
 
+2. Backend (NodeJS + Express)
 
-	2.	Backend (NodeJS + Express)
-The backend handles the server-side logic:
-	•	Receives the image uploaded by the user.
-	•	Uses the Google Cloud Vision API to analyze the image. This API offers powerful image analysis capabilities, such as label detection, face detection, and optical character recognition (OCR). By utilizing this service, the application can quickly provide users with valuable insights about their uploaded images.
-	•	Returns the list of results as an HTML response.
+The backend handles the server-side logic, which includes:
 
+	•	Image Upload: The server receives the image uploaded by the user.
+	•	Image Analysis: The application utilizes the Google Cloud Vision API to analyze the uploaded image. This powerful API offers a range of image analysis capabilities, including:
+	•	Label Detection: Identifies objects and entities within the image.
+	•	Face Detection: Detects human faces and can provide details such as emotional expressions.
+	•	Optical Character Recognition (OCR): Recognizes and extracts text from images.
+By leveraging these features, the application can quickly deliver valuable insights about the user’s uploaded images, enhancing the user experience.
+	•	Response Generation: After processing the image, the server returns a list of results as an HTML response, which the frontend displays to the user.
 
-	3.	API Setup
-To set up the API:
-	•	Enabled the required APIs (including Google Cloud Vision) in the developer console.
-	•	Created a service account and downloaded the credentials JSON file.
-	•	Used these credentials for authentication when making API requests from the server.
+3. API Setup
 
+To set up the Google Cloud Vision API:
 
-	4.	Deployment
-The app was deployed using the following steps:
-	1.	Created an app.yaml file for deployment.
-	2.	Used Google Cloud SDK commands to deploy the application.
+	•	API Enablement: Enabled the required APIs, including the Google Cloud Vision API, in the Google Cloud Developer Console.
+	•	Service Account Creation: Created a service account and downloaded the credentials JSON file, which is essential for authenticating API requests.
+	•	Authentication: Utilized these credentials to authenticate when making API requests from the server, ensuring secure communication with Google Cloud services.
+
+4. Deployment
+
+The application was deployed using the following steps:
+
+	1.	Created an app.yaml file to configure deployment settings.
+	2.	Executed Google Cloud SDK commands to deploy the application:
 
 gcloud auth login
 gcloud config set project YOUR_PROJECT_ID
 gcloud app deploy
+
 
 4. State of System
 
