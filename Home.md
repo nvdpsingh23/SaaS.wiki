@@ -1,10 +1,10 @@
-Group 10
+# Group 10
 
 	•	Jathin Kalyanam - ql7229
 	•	Navdeep Singh - eh8100
 	•	Sree Vardhan Reddy Aerva - ie3497
 
-Wiki Pages
+# Wiki Pages
 
 	1.	App
 	2.	Demonstration
@@ -13,7 +13,7 @@ Wiki Pages
         5. Google Cloud Run Console
 
 
-1. App
+## 1. App
 
 This section provides a direct link to the deployed application:
 
@@ -21,7 +21,7 @@ Link to Deployed Application: [App Link](https://saas-project-990076805886.us-ce
 
 You can access and test the application by following this link.
 
-2. Demonstration
+## 2. Demonstration
 
 Upload Form:
 
@@ -54,7 +54,7 @@ After uploading the image, the results are displayed as a list:
 
 
 
-3. Explanation
+## 3. Explanation
 
 This section explains the code, the workflow, and how we deployed the application.
 
@@ -95,13 +95,13 @@ gcloud config set project YOUR_PROJECT_ID
 gcloud app deploy
 
 
-4. State of System
+## 4. State of System
 
 Current Status:
 
 	•	The application is fully functional. Users can upload images, and the system interacts with the API to return results.
 
-5. Google Cloud Run Console
+## 5. Google Cloud Run Console
 <img width="1470" alt="Screenshot 2024-10-24 at 10 38 16 AM" src="https://github.com/user-attachments/assets/cac07e31-92f3-4a85-8cd1-107ee694f289">
 
 ![WhatsApp Image 2024-10-24 at 10 36 43](https://github.com/user-attachments/assets/c710bbcb-7f34-4478-a10f-f4062edd21f0)
