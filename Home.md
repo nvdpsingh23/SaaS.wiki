@@ -15,7 +15,7 @@ Wiki Pages
 
 This section provides a direct link to the deployed application:
 
-Link to Deployed Application: https://qwiklabs-gcp-00-edd6a845c28.uw.r.appspot.com
+Link to Deployed Application: [App Link](https://saas-project-990076805886.us-central1.run.app/)
 
 You can access and test the application by following this link.
 
