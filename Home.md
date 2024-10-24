@@ -49,13 +49,9 @@ This section explains the code, the workflow, and how we deployed the applicatio
 1. Frontend (HTML Form)
 
 The frontend consists of a simple HTML form that allows users to upload an image. It uses enctype="multipart/form-data" to send image data to the server.
+<img width="1108" alt="Screenshot 2024-10-24 at 3 09 54 AM" src="https://github.com/user-attachments/assets/53d39aa8-6dfe-40ce-b137-7e5ec0e1653b">
 
-<form action="/upload" method="POST" enctype="multipart/form-data">
-    <input type="file" name="image" accept="image/*" required>
-    <button type="submit">Upload Image</button>
-</form>
 
-This form sends a POST request to the /upload endpoint.
 
 2. Backend (NodeJS + Express)
 
@@ -90,6 +86,3 @@ Current Status:
 
 	•	The application is fully functional. Users can upload images, and the system interacts with the API to return results.
 
-Known Issues:
-
-	•	None currently. If you encounter issues, feel free to open a GitHub issue in the repository.
