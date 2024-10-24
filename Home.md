@@ -26,7 +26,7 @@ You can access and test the application by following this link.
 Upload Form:
 
 Below is a screenshot of the form where users can upload an image for analysis:
-<img width="1440" alt="Screenshot 2024-10-24 at 10 30 29 AM" src="https://github.com/user-attachments/assets/e8d30bad-5ebf-4318-ae55-94e9185363b6">
+<img width="720" alt="Screenshot 2024-10-24 at 10 30 29 AM" src="https://github.com/user-attachments/assets/e8d30bad-5ebf-4318-ae55-94e9185363b6">
 
 
 
@@ -39,9 +39,10 @@ Pictures Used:
 Results:
 
 After uploading the image, the results are displayed as a list:
-<img width="1440" alt="Screenshot 2024-10-24 at 10 31 35 AM" src="https://github.com/user-attachments/assets/31190578-033f-43da-a2ad-de3dd617e12a">
-<img width="1440" alt="Screenshot 2024-10-24 at 10 32 24 AM" src="https://github.com/user-attachments/assets/b15a3d10-d091-4d2c-9005-99a3878656e1">
-<img width="1440" alt="Screenshot 2024-10-24 at 10 32 08 AM" src="https://github.com/user-attachments/assets/21a8bd04-b2ea-4437-954f-44462f46bc80">
+<img width="720" alt="Screenshot 2024-10-24 at 10 31 35 AM" src="https://github.com/user-attachments/assets/31190578-033f-43da-a2ad-de3dd617e12a">
+<img width="720" alt="Screenshot 2024-10-24 at 10 32 08 AM" src="https://github.com/user-attachments/assets/21a8bd04-b2ea-4437-954f-44462f46bc80">
+<img width="720" alt="Screenshot 2024-10-24 at 10 32 24 AM" src="https://github.com/user-attachments/assets/b15a3d10-d091-4d2c-9005-99a3878656e1">
+
 
 
 
@@ -54,7 +55,7 @@ This section explains the code, the workflow, and how we deployed the applicatio
 
 The frontend consists of a simple HTML form that allows users to upload an image. It uses enctype="multipart/form-data" to send image data to the server.
 
-<img width="1440" alt="Screenshot 2024-10-24 at 10 30 29 AM" src="https://github.com/user-attachments/assets/5dd7fd90-3822-4f8f-b638-bf9e2522d13e">
+<img width="720" alt="Screenshot 2024-10-24 at 10 30 29 AM" src="https://github.com/user-attachments/assets/5dd7fd90-3822-4f8f-b638-bf9e2522d13e">
 
 
 
